@@ -1,0 +1,7 @@
+fastapi>=0.95
+uvicorn[standard]>=0.22
+PyPDF2>=3.0
+openai>=1.0
+pinecone-client>=2.2.2
+faiss-cpu>=1.7.4
+requests>=2.28

@@ -1,0 +1,6 @@
+1. What is the definition of agentic AI?
+2. What are the main capabilities required for an agentic system?
+3. How does the eBook describe safety considerations for agentic models?
+4. What are common architectural components of agentic systems mentioned?
+5. Summarize the recommended evaluation metrics for agentic behavior.
+6. Are there any case studies or examples of agentic systems in the book?
